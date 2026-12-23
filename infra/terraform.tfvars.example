@@ -1,0 +1,13 @@
+environment_name = "portfolio"
+location         = "westeurope"
+
+enable_allowed_locations_policy         = false
+key_vault_public_network_access_enabled = false
+
+tags = {
+  environment = "portfolio"
+  managed-by  = "terraform"
+  owner       = "platform-engineering"
+  workload    = "landing-zone-reference"
+}
+

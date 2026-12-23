@@ -1,0 +1,7 @@
+name: azure-landing-zone-terraform
+metadata:
+  template: personal-reference-architecture@1.0.0
+infra:
+  provider: terraform
+  path: ./infra
+
